@@ -1,0 +1,62 @@
+ npm create vite@latest
+
+ //install Tailwindcss
+ >   npm install tailwindcss @tailwindcss/vite
+
+ vite a pasete korbo > import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [
+    tailwindcss(),
+  ],
+})
+
+App.css delete kore debo 
+index.css a apaste korbo > @import "tailwindcss";
+
+>npm run dev
+
+next work >
+install shadcn.ui > vite > installation >Edit  tsconfig.json theke copy korbo 
+ {        "baseUrl": ".",
+          "paths": {
+          "@/*": [
+          "./src/*"
+          ]
+          }
+}
+    then create jsCconfig.json under vite-project
+    then 'Update vite.config.ts' theke path copy korbo > import path from "path
+    and then paste vite.config.js 
+
+    also copy from 'Update vite.config.ts'  > 
+     plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+
+  and then paste  vite.config.js 
+
+
+
+
+install>npm install @vitejs/plugin-react , then add vite.config.js a 
+  import react from '@vitejs/plugin-react'   // ✅ এটা missing ছিল
+
+
+
+  then , install > npx shadcn@latest init
+select >  Radix
+then select > Nova
+tarpor sobkecu set korbo 
+
+then , install > npm i react-router-dom
+
+install > npm i axios
+
+
+
+সাধারণত React app refresh দিলে সব Redux state মুছে যায়। redux-persist ব্যবহার করলে state টা storage-এ save হয়ে থাকে এবং পরের বার app খুললে সেই state আবার load হয়।

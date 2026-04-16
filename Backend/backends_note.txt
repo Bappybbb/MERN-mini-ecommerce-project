@@ -1,0 +1,46 @@
+  register > Body> {"firstName":"Bappy",
+                     "lastName":"hasan",
+                     "email":"fshn@gmail.com",
+                     "password":"fskjf"}
+                     
+//jekhane jhekane isAuthenticated drkr sekhane Bearer token pass korano lagbe
+ verify > Header > Authorization > Bearer token
+ reVerify > Body >  {"email":"fsi@gmail.com"}     
+login > Body > { "email":"fshn@gmail.com", "password":"fskjf"}
+logout > 
+forgotPassword > Body > { "email":"fshn@gmail.com"} //OTP asbe email a then verify OTP korte pare
+
+verifyOTP > Body > {
+    "otp":""
+}    and http://localhost:8000/api/v1/user/verifyOTP/bapyyj@gmail.com
+  
+
+changePassword > Body > {
+    "newPassword":"12qwaszx",
+    "confirmPassword":"12qwaszx"
+}  and http://localhost:8000/api/v1/user/changePassword/bappy@gmail.com
+
+
+
+Get >allUser >  Headers > Bearer accessToken //accessToken pawa jabe jokon email and password deye login kora hoi
+//allUser pate postMan er vitor Environment er newCollction toire korbo and 
+  variable               value
+  accessToken           token debo login theke pawar password
+  refreshToken          token debo login theke pawar password
+  now 
+  collection a GET > Headers >  isAuthentication     Bearer {{accessToken}}
+ //now puro users   pabo
+
+
+
+
+
+  npm init -y
+ npm i dotenv express nodemon jsonwebtoken mongoose  bcryptjs  nodemailer
+
+//THis gmail running on >bbapi8769@gmail.com< gmail
+gmail verification er jonno https://myaccount.google.com/apppasswords  geye new pass set korbo 
+
+
+
+  npm i cors
